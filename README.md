@@ -1,11 +1,12 @@
-<img width="528" height="528" alt="radial_pdf_light" src="https://github.com/user-attachments/assets/dcf953fe-822b-4b62-850e-1267be1a12a8" />
 
-<img width="1020" height="640" alt="image_editor" src="https://github.com/user-attachments/assets/be60f3a8-eac6-4135-aa7d-a192e7df66ed" />
+
+
 
 # Fily
 
 Ultra-fast, 100% offline Windows desktop file converter & quick-editor with a circular frosted-glass radial pie-menu (modeled after Filee UI).
 <img width="528" height="528" alt="radial_image_dark" src="https://github.com/user-attachments/assets/3869d92d-5d6b-4fab-a438-6d5a29cca41c" />
+<img width="528" height="528" alt="radial_pdf_light" src="https://github.com/user-attachments/assets/dcf953fe-822b-4b62-850e-1267be1a12a8" />
 ## Features
 - **Sub-300ms Radial Pie-Menu** — Frameless translucent 8-wedge donut wheel rendered with PyQt6 `QPainter`, lazy imports so heavy libraries only load inside background `QThread` workers.
 - **Full Offline Conversion Matrix**:
@@ -38,7 +39,7 @@ Fast-boot folder build (recommended for instant right-click popup):
 python build.py
 # Output: dist\Fily\Fily.exe
 ```
-
+<img width="1020" height="640" alt="image_editor" src="https://github.com/user-attachments/assets/be60f3a8-eac6-4135-aa7d-a192e7df66ed" />
 Single portable `.exe` build:
 ```powershell
 python build.py --onefile
