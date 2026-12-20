@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+dist_installer/
+output/
+*.spec
+.venv/
+venv/
+.pytest_cache/
+*.tmp
